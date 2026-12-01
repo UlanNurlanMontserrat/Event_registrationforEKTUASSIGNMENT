@@ -1,2 +1,2 @@
 # Event_registrationforEKTUASSIGNMENT
-Event registration software that ensures every applicant is registered
+An event registration software designed to make organizing and attending events easier. The platform allows users to browse upcoming events, register for participation, and manage their bookings, while giving organizers a simple way to create events, track registrations, and manage attendees. The goal is to make the entire registration process more convenient, organized, and efficient.
