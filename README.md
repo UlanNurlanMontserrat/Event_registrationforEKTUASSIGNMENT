@@ -1,2 +1,25 @@
-# Event_registrationforEKTUASSIGNMENT
-An event registration software designed to make organizing and attending events easier. The platform allows users to browse upcoming events, register for participation, and manage their bookings, while giving organizers a simple way to create events, track registrations, and manage attendees. The goal is to make the entire registration process more convenient, organized, and efficient.
+# EventHub
+
+Event registration platform built with Python, Flask and SQLite.
+
+## Run
+    pip install -r requirements.txt
+    python app.py
+
+Open http://127.0.0.1:5000. The database (`eventhub.db`) is created automatically.
+
+## Try it
+1. Sign up as an organizer, create an event and tick **Publish**.
+2. Log out, sign up as an attendee and register.
+3. Log in as the organizer to check in attendees or export the list.
+
+## Features
+- Event search and category filter
+- Registration with ticket code, cancellation and calendar (.ics) download
+- Organizer studio with capacity limits and drafts
+- Attendee management, check-in and CSV export
+
+## Limitations
+- Paid bookings stay Pending until the organizer confirms them; there is no online payment.
+- Anyone can sign up as an organizer.
+- For local use. A public deployment needs a production server, HTTPS and a fixed `SECRET_KEY`.
